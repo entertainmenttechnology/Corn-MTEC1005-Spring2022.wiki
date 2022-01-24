@@ -1,0 +1,1 @@
+The notes from each class will be posted here. Please visit this page after the first class for more information.
