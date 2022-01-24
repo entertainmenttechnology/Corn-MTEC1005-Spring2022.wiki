@@ -1,0 +1,31 @@
+**The items listed below will be needed for your Arduino kit this semester, beginning in the third week of this class. Be sure to bring your kit to class each session.**
+
+This kit includes an Arduino and various prototyping components that will be used in this class as well as some 2000 level classes. 
+
+There are two ways of purchasing the kit:
+1. I would recommend purchasing the components directly from [DigiKey](https://www.digikey.com/), using the links below. Please note the quantities of each item because some components, like LEDs and resistors, require multiples. The total cost of the kit should be around $70. 
+_Note: If any items are out of stock, please do not backorder them. Reach out to me via Slack or email and I will find a replacement component._
+
+2. You may also purchase these items through [City Tech's bookstore](https://www.bkstr.com/newyorkcitystore/home) online, but their purchase prices are double for most items(!). If you have a pre-paid bookstore voucher, you may want to go this route. For anyone without a voucher, DigiKey will likely be your best bet for overall lowest price. You may purchase these parts from any vendor, as long as the specs are compatible.
+
+
+***
+(1) [Arduino Uno SMD R3 ATmega328](https://www.digikey.com/product-detail/en/A000073/1050-1041-ND/3476357) (or off-brand R3 compatible)    
+(1) [USB 2.0 Cable A Male to B Male 6'](https://www.digikey.com/product-detail/en/3021007-06/Q364-ND/1531291) (shorter length ok. longer gives more room to work with.)    
+(1) [Solderless Breadboard - 830 Tie Points](https://www.digikey.com/product-detail/en/239/1528-2143-ND/7244929) (half-sized breadboard also ok, full-sized more ideal)    
+(10) [220 Ohms ±5% Through Hole Resistor](https://www.digikey.com/product-detail/en/CFR25J220R/A141517CT-ND/9648730)    
+(10) [1 kOhms ±5% Through Hole Resistor](https://www.digikey.com/product-detail/en/CFR25J1K0/A105935CT-ND/3477498)    
+(10) [10 kOhms ±5% Through Hole Resistor](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT10K0/1741265)    
+(3) [White LED](https://www.digikey.com/product-detail/en/C512A-WNN-CZ0B0152/C512A-WNN-CZ0B0152CT-ND/6138557), (3) [Red LED](https://www.digikey.com/en/products/detail/creeled-inc/C503B-RCN-CW0Z0AA1/1922930), (3) [Green LED](https://www.digikey.com/en/products/detail/creeled-inc/C503B-GCN-CY0C0792/6138541), (3) [Blue LED](https://www.digikey.com/en/products/detail/creeled-inc/C503B-BCN-CV0Z0462/6138534) (or any color assortment totaling 12 LEDs, 3mm or 5mm, through hole.)  
+(1) [Piezo Transducer](https://www.digikey.com/product-detail/en/TP124005-2/2104-TP124005-2CT-ND/10288171)    
+(1) [10k Ohm Potentiometer](https://www.digikey.com/product-detail/en/P160KN2-0QA25B10K/987-1715-ND/5957459)    
+(1) [Photo Cell](https://www.digikey.com/product-detail/en/161/1528-2141-ND/7244927)    
+(1) [Servomotor, RC (Hobby) 5VDC](https://www.digikey.com/product-detail/en/169/1528-1076-ND/5154651) (if ordering from elsewhere, make sure solderless connector is included)    
+(1) [Jumper Wire Male to Male 6" - 28 AWG](https://www.digikey.com/product-detail/en/PRT-12795/1568-1512-ND/5993860)    
+(1) [Jumper Wire Female to Female 6" - 28 AWG](https://www.digikey.com/product-detail/en/PRT-12796/1568-1513-ND/5993861)    
+(4) [Tactile Switch Through Hole](https://www.digikey.com/en/products/detail/e-switch/TL1105EF100Q/378962) (or any switches w/ similar specs)   
+(1) [Wire Stripper / Cutter](https://www.digikey.com/product-detail/en/jonard-tools/JIC-1022/K521-ND/1218354) or [this one also works](https://www.digikey.com/en/products/detail/jonard-tools/JIC-2030/2308356) (or any model that can strip 22 AWG)   
+(1) [22 AWG Hook-Up Wire Solid Yellow 25'](https://www.digikey.com/product-detail/en/PRT-08024/1568-1564-ND/6833923) (or any other color) 
+
+***
+_Note: If subbing any items above, double check that all components are breadboard compatible. "Through hole" refers to the type of mounting, and "AWG" refers to wire thickness._
