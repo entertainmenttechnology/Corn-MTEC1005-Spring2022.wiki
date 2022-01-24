@@ -1,4 +1,4 @@
-## **MTEC 1005: PHYSICAL COMPUTING SKILLS LAB**        
+## **MTEC 1005 - D289: PHYSICAL COMPUTING SKILLS LAB**        
   
 Emerging Media Technologies (MTEC)   
 Department of Entertainment Technology   
@@ -8,7 +8,8 @@ Spring 2022
   
 ### COURSE INFORMATION  
 When: Tuesdays 11:30 AM - 2:00 PM        
-Location: On-Campus in Voorhees V-225          
+Location: On-Campus in Voorhees V-225        
+Modality: Fully In-Person  
 Professor: Josh Corn          
 Course site: [https://github.com/entertainmenttechnology/Corn-MTEC1005-Spring2022](https://github.com/entertainmenttechnology/Corn-MTEC1005-Spring2022)   
 Slack: [https://MTEC1005-SP22-T.slack.com](https://MTEC1005-SP22-T.slack.com)        
