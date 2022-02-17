@@ -1,1 +1,52 @@
-The notes from each class will be posted here. Please visit this page after the first class for more information.
+## SESSION 2   
+  
+### WHAT IS PHYSICAL COMPUTING?  
+Sensing and controlling the **physical world** through hardware and software    
+[Hill of Reign (2015) - Euclid](https://www.youtube.com/watch?v=WJ6wqofFgBc)
+
+Connecting electronic and physical media through (mostly) **human-centered interactive systems**    
+[Eyewriter (2009) - Free Art and Technology, OpenFrameworks, Graffiti Research Lab](http://www.eyewriter.org/)
+
+Augmenting physical objects and environments with the ability to **sense, see, talk, move, generate, connect, and be "smart"**    
+[Tiny Sorter (2019) - Google Creative Lab](https://experiments.withgoogle.com/tiny-sorter)
+
+Prioritizes **body-centered computing interfaces**   
+[Play (2018) - Urs Fischer, Madeline Hollander](https://gagosian.com/exhibitions/2018/urs-fischer-play/)
+
+### Examples:
+
+First sculpture in the world controlled by a computer?  
+[The Senster (1970) – Edward Ihnatowicz](https://youtu.be/1jDt5unArNk) 
+
+Recent exploration of hive-minded robot behaviors (The Senster - updated)    
+[Manus (2018) - Madeline Gannon](https://atonaton.com/manus)  
+  
+Student project using Arduino-- an interactive sculpture and simple game:   
+[AuraFlora AFB1 by Frank (2012)](https://youtu.be/6QGpT1OvI_g)
+
+Simple game project with Instructables resource to build your own    
+[Reaction Game (2018) - "R0RSHACH"](https://www.instructables.com/id/Reaction-Game-1/)
+
+New interfaces in gaming / prototyping techniques with cardboard:  
+[Nintendo Labo](https://youtu.be/P3Bd3HUMkyU) 
+
+Experiments in musical instrument interfaces:  
+[Botanicus Interacticus by Disney](https://youtu.be/EcRSKEIucjk) 
+
+Bringing interactivity to museums:  
+[Local Projects and Cooper Hewitt](https://localprojects.com/work/interactive-installations/turning-visitors-into-designers/) 
+
+Interactive retail:  
+[Dalziel and Pow’s Animated Smart Wall](https://vimeo.com/121878247)
+
+Emerging market of electronic-textiles:   
+[Jacquard + Levi's - Google ATAP](https://www.postscapes.com/googles-project-jacquard-brings-touch-to-textiles/) 
+
+Exploding market of Internet of Things (IoT):  
+[Best of 2019 CES Smart Home Tech](https://youtu.be/iL_FcHC-7RA?t=308) 
+
+Does physical computing _always_ involve human-centered interfaces?   
+[Cockroach Controlled Robot by Garnet Hertz](https://youtu.be/7mTb7LYj7KE)      
+
+### LAB    
+2/15: [LAB: ELECTRONICS PRIMER PART 1](https://drive.google.com/file/d/1Gp03s7d0nD-1AAz9Lq2kFldbw2sMVcOA/view?usp=sharing)  
