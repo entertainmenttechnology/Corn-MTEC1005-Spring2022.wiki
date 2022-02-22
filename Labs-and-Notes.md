@@ -50,3 +50,7 @@ Does physical computing _always_ involve human-centered interfaces?
 
 ### LAB    
 2/15: [LAB: ELECTRONICS PRIMER PART 1](https://drive.google.com/file/d/1Gp03s7d0nD-1AAz9Lq2kFldbw2sMVcOA/view?usp=sharing)  
+
+## SESSION 3 
+### LAB     
+2/22: [LAB: MAKING LIGHT](https://drive.google.com/file/d/1XU4CFjBYgJcgJVTU37x9eca0TVvn6i4I/view?usp=sharing)    
