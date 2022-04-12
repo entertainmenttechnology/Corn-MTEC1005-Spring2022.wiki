@@ -82,3 +82,7 @@ Does physical computing _always_ involve human-centered interfaces?
 [Video #6](https://vimeo.com/637957804/333f922f40)  
 [Video #7](https://vimeo.com/637957941/74393cf028)  
 [Video #8](https://vimeo.com/637958266/c734ec5b33)  
+
+## SESSION 9    
+### LAB    
+04/05:   [LAB: SERVO CONTINUED](https://drive.google.com/file/d/17TK5BfyywkZ18Hk3Fd-quGKnwSn0L1F3/view?usp=sharing)  
